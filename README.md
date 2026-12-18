@@ -5,7 +5,7 @@ Hello, this is **Vishwa**.
 I'm a passionate **security researcher** working across **OSINT, threat intelligence and AI security**. I also do **vulnerability research and bug bounty**, **authorized pentests** and **CTFs**, and I write up what I break.
 I love **offensive security, DFIR, malware analysis and detection engineering**.
 I also work on **embedded and IIoT security** (ESP32, Modbus).
-I love **Linux** (Kali, Parrot, Debian) and I write **Python, C/C++, Java and C#**.
+I love **Linux** (Kali, Parrot, Debian) and I write **Python, C/C++, and Java.
 
 - 🌐 [My portfolio and security writeups](https://vishwakumarv.github.io)
 - 💻 [What am I building? (**GitHub**, you're already here)](https://github.com/vishwakumarv)
